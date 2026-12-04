@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zipnamefix"
+version = "0.1.0"
+description = "码名匣：ZIP 文件名编码预览、猜测与 UTF-8 重打包（本机 CLI）"
+readme = "README.md"
+requires-python = ">=3.13"
+# 运行时无第三方依赖；正式 LICENSE 待发布稿装配（拟采 MIT）。
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+zipnamefix = "zipnamefix.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["zipnamefix*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

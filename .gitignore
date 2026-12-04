@@ -1,0 +1,19 @@
+# 本地虚拟环境与缓存
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*$py.class
+.Python
+
+# 本地输出目录（演示/调试用，不入库）
+output/
+output-*/
+*.egg-info/
+dist/
+build/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
